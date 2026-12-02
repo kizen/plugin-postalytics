@@ -1,9 +1,11 @@
 {
   "name": "Postalytics",
   "api_name": "postalytics",
-  "version": "2.0.5",
+  "version": "2.0.6",
   "description": "Send direct mail postcards and letters through Postalytics.",
   "categories": ["marketing_automation_advertising"],
+  "is_beta": false,
+  "support_type": "kizen_supported",
   "agentic_description": "Send direct mail postcards and letters through Postalytics.",
   "external_link": "",
   "release_branches": ["main"],
